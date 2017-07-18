@@ -62,8 +62,6 @@ This WordPress project is intended to provide:
   #This will install Codeception for Wordpress. 
   ```
 
-   
-
 - Run the Server
   
   `php -S localhost:8000`
