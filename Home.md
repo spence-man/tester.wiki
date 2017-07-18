@@ -26,7 +26,7 @@ This WordPress project is intended to provide:
 
 ## Installation
 
-  Installation process for the setting up Wordpress on a local environment.
+Installation process for the setting up Wordpress on a local environment.
 
 - **Create the MySQL user and database using the MariaDB monitor**.
 
@@ -38,9 +38,7 @@ FLUSH PRIVILEGES;
 EXIT
 ```
 
-- **Download Chap-Press Git** 
-
-`#includes wordpress`
+- **Download Chap-Press Git with WordPress** 
 
 ```
 git clone git@github.com:chapmanu/chap-press.git
@@ -58,6 +56,7 @@ Navigate to project folder root: `/chap-press` and use composer:
 ```
 composer install
 ./vendor/bin/codecept --version
+
 #This will install Codeception for Wordpress.  
 ```
 
@@ -66,11 +65,9 @@ composer install
 `php -S localhost:8000`
 
 
-Server should be running in the terminal displaying PHP version, port location, and document root.
-
 Go to your browser and enter the url port: `http://localhost:8000`
 
-
+Server should be running in the terminal displaying PHP version, port location, and document root.
 Finish the final instructions through the WordPress installation. The WordPress admin panel should be displayed and the user should have full access to developing in a local environment.
 
 ## Debugging
@@ -87,7 +84,7 @@ It will also hide the errors so they do not interrupt page generation.
 | `define( 'WP_DEBUG', true );` | Enable WP_DEBUG mode |
 | `define( 'WP_DEBUG_LOG', true );` | Enable Debug logging to `/wp-content/debug.log` |
 | `define( 'WP_DEBUG_DISPLAY', false );` | Disable display of errors and warnings |
-| `@ini_set( 'display_errors', 0 );` | '' |
+| `@ini_set( 'display_errors', 0 );` | // |
 | `define( 'SCRIPT_DEBUG', true );` | Uses unminified versions of core JS and CSS files |
 
 ## Automated Testing ###
