@@ -87,7 +87,7 @@ It will also hide the errors so they do not interrupt page generation.
 | `define( 'WP_DEBUG', true );` | Enable WP_DEBUG mode |
 | `define( 'WP_DEBUG_LOG', true );` | Enable Debug logging to `/wp-content/debug.log` |
 | `define( 'WP_DEBUG_DISPLAY', false );` | Disable display of errors and warnings |
-| `@ini_set( 'display_errors', 0 )` | '' |
+| `@ini_set( 'display_errors', 0 );` | '' |
 | `define( 'SCRIPT_DEBUG', true );` | Uses unminified versions of core JS and CSS files |
 
 ## Automated Testing ###
