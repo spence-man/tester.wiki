@@ -45,9 +45,10 @@ This WordPress project is intended to provide:
   cd chap-press/public
   cp -v wp-config.php{-dist,}
 
-  # The wp-config file already contains the database information to get started. These are for local development only.
+  # The wp-config file already contains the database information to get started.
+  # These are for local development only.
   ```
-
+  
   
 
 - Install Automated Test Suite
@@ -57,30 +58,31 @@ This WordPress project is intended to provide:
   ```
   composer install
   ./vendor/bin/codecept --version
-
-  #This will install Codeception for Wordpress. 
+  #This will install Codeception for Wordpress.  
   ```
 
 - Run the Server
   
   `php -S localhost:8000`
   
-Go to your browser and enter the url port: `http://localhost:8000`
 
-Server should be running in the terminal displaying PHP version, port location, and document root. Finish the final instructions through the WordPress installation. The WordPress admin panel should be displayed and the user should have full access to developing in a local environment.
+  Server should be running in the terminal displaying PHP version, port location, and document root.
 
+  Go to your browser and enter the url port:
+  ```
+  http://localhost:8000
+  ```
 
+  Finish the final instructions through the WordPress installation. The WordPress admin panel should be displayed and the user should have full access to developing in a local environment.
 
 ## Debugging
 
   WordPress comes with specific debug systems designed to simplify the process.
   The following are meant only for local testing and staging installs.
 
-
   The following code is already set in the `wp-config.php` file.
   It will log all errors, notices, and warnings to a file called `debug.log` in the wp-content directory.
   It will also hide the errors so they do not interrupt page generation.
-
 
 | Command | Description |
 | --- | --- |
@@ -90,7 +92,7 @@ Server should be running in the terminal displaying PHP version, port location, 
 | `@ini_set( 'display_errors', 0 )` | '' |
 | `define( 'SCRIPT_DEBUG', true );` | Uses unminified versions of core JS and CSS files |
 
-### Usage ###
+## Automated Testing ###
 
 | Command | Description |
 | --- | --- |
