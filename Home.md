@@ -39,7 +39,9 @@ EXIT
 ```
 
 - **Download Chap-Press Git** 
-    `_includes wordpress_`
+
+`_includes wordpress_`
+
 ```
 git clone git@github.com:chapmanu/chap-press.git
 cd chap-press/public
@@ -66,10 +68,8 @@ composer install
 
 Server should be running in the terminal displaying PHP version, port location, and document root.
 
-Go to your browser and enter the url port:
-```
-http://localhost:8000
-```
+Go to your browser and enter the url port: `http://localhost:8000`
+
 
 Finish the final instructions through the WordPress installation. The WordPress admin panel should be displayed and the user should have full access to developing in a local environment.
 
