@@ -24,6 +24,8 @@ This WordPress project is intended to provide:
 - PHP 7
 - Codeception for Wordpress (Wp-Browser 1.21)
 
+***
+
 ## Installation
 
 Installation process for the setting up Wordpress on a local environment.
@@ -71,6 +73,8 @@ Go to your browser and enter the url port: `http://localhost:8000`
 Server should be running in the terminal displaying PHP version, port location, and document root.
 Finish the final instructions through the WordPress installation. The WordPress admin panel should be displayed and the user should have full access to developing in a local environment.
 
+***
+
 ## Debugging
 
 WordPress comes with specific debug systems designed to simplify the process.
@@ -87,6 +91,8 @@ It will also hide the errors so they do not interrupt page generation.
 | `define( 'WP_DEBUG_DISPLAY', false );` | Disable display of errors and warnings |
 | `@ini_set( 'display_errors', 0 );` | // |
 | `define( 'SCRIPT_DEBUG', true );` | Uses unminified versions of core JS and CSS files |
+
+***
 
 ## Automated Testing ###
 
@@ -129,6 +135,7 @@ See [Codeception Console Commands](http://codeception.com/docs/reference/Command
 
 See [Chappress Wiki - Automated Testing](https://github.com/chapmanu/chap-press/wiki#automated-testing)
 
+***
 
 ## Troubleshooting
 
