@@ -45,8 +45,7 @@ This WordPress project is intended to provide:
   cd chap-press/public
   cp -v wp-config.php{-dist,}
 
-  # The wp-config file already contains the database information to get started.
-  # These are for local development only.
+  # The wp-config file already contains the database information to get started. These are for local development only.
   ```
 
   
@@ -66,12 +65,9 @@ This WordPress project is intended to provide:
   
   `php -S localhost:8000`
   
+Go to your browser and enter the url port: `http://localhost:8000`
 
-  Server should be running in the terminal displaying PHP version, port location, and document root.
-
-  Go to your browser and enter the url port: `http://localhost:8000`
-
-  Finish the final instructions through the WordPress installation. The WordPress admin panel should be displayed and the user should have full access to developing in a local environment.
+Server should be running in the terminal displaying PHP version, port location, and document root. Finish the final instructions through the WordPress installation. The WordPress admin panel should be displayed and the user should have full access to developing in a local environment.
 
 
 
