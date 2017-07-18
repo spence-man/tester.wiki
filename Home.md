@@ -84,6 +84,8 @@ The following code is already set in the `wp-config.php` file.
 It will log all errors, notices, and warnings to a file called `debug.log` in the wp-content directory.
 It will also hide the errors so they do not interrupt page generation.
 
+<br/>
+
 | Command | Description |
 | --- | --- |
 | `define( 'WP_DEBUG', true );` | Enable WP_DEBUG mode |
@@ -103,15 +105,16 @@ Codeception is executed as:
 `./vendor/bin/codecept`
 
 For brevity, you can create an alias that refers to that path:
+`#For a permanent alias, add this to your local path environment (e.g. ~/.bash_profile)`
 
 ```
 alias codecept=./vendor/bin/codecept
 codecept run 
-
-#For a permanent alias, add this to your local path environment (e.g. `~/.bash_profile`)
 ```
 
 ![Demo](http://codeception.com/images/codecept_run.gif)
+
+<br/>
 
 | Command | Description |
 | --- | --- |
@@ -129,6 +132,8 @@ codecept run
 | `codecept g:test suite Custom Name` | Generates Unit test |
 | `codecept g:wpunit suite Custom Name` | Generates WPUnit test |
 | `codecept run --h` | General help |
+
+<br/>
 
 
 See [Codeception Console Commands](http://codeception.com/docs/reference/Commands)
