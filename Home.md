@@ -28,7 +28,7 @@ This WordPress project is intended to provide:
 
   Installation process for the setting up Wordpress on a local environment.
 
-- Create the MySQL user and database using the MariaDB monitor.
+- **Create the MySQL user and database using the MariaDB monitor**.
 
 ```
 mysql -uroot
@@ -38,8 +38,8 @@ FLUSH PRIVILEGES;
 EXIT
 ```
 
-- Download WordPress 
-
+- **Download Chap-Press Git** 
+    `_includes wordpress_`
 ```
 git clone git@github.com:chapmanu/chap-press.git
 cd chap-press/public
@@ -49,7 +49,7 @@ cp -v wp-config.php{-dist,}
 # These are for local development only.
 ```
 
-- Install Automated Test Suite
+- **Install Automated Test Suite**
 
 Navigate to project folder root: `/chap-press` and use composer:
 
@@ -59,7 +59,7 @@ composer install
 #This will install Codeception for Wordpress.  
 ```
 
-- Run the Server
+- **Run the Server**
   
 `php -S localhost:8000`
 
