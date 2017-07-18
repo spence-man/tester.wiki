@@ -92,6 +92,12 @@ It will also hide the errors so they do not interrupt page generation.
 
 ## Automated Testing ###
 
+Please make sure your local development server is running. Tests are executed with 'run' command. 
+
+[Quick Start](http://codeception.com/quickstart)
+
+![Demo](http://codeception.com/images/codecept_run.gif)
+
 | Command | Description |
 | --- | --- |
 | `codecept run` | Run all tests |
@@ -109,7 +115,6 @@ It will also hide the errors so they do not interrupt page generation.
 | `codecept g:wpunit suite Custom Name` | Generates WPUnit test |
 | `codecept run --h` | General help |
 
-![Demo](http://codeception.com/images/codecept_run.gif)
 
 See [Commands](http://codeception.com/docs/reference/Commands)
 
