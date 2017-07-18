@@ -109,6 +109,8 @@ It will also hide the errors so they do not interrupt page generation.
 | `codecept g:wpunit suite Custom Name` | Generates WPUnit test |
 | `codecept run --h` | General help |
 
+![Demo](http://codeception.com/images/codecept_run.gif)
+
 See [Commands](http://codeception.com/docs/reference/Commands)
 
 
