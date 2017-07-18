@@ -40,7 +40,7 @@ EXIT
 
 - **Download Chap-Press Git** 
 
-`_includes wordpress_`
+`#includes wordpress`
 
 ```
 git clone git@github.com:chapmanu/chap-press.git
