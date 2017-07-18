@@ -134,4 +134,4 @@ If you see this error when trying to create or grant privileges to a MYSQL user:
 
 Run `FLUSH PRIVILEGES;` first then run the command.
 
-Source: https://unix.stackexchange.com/a/102916
+[Source](https://unix.stackexchange.com/a/102916)
