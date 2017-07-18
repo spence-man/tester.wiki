@@ -104,7 +104,7 @@ Codeception is executed as:
 
 `./vendor/bin/codecept`
 
-For brevity, you can create an alias that refers to that path:
+For brevity, you can create an **alias** that refers to that path:
 
 `#For a permanent alias, add this to your local path environment (e.g. ~/.bash_profile)`
 
