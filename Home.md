@@ -22,7 +22,7 @@ This WordPress project is intended to provide:
   - Wordpress Command Line (1.2.1)
   - Composer (1.4.2)
 - PHP 7
-- Codeception for Wordpress (Wp-Browser (1.21))
+- Codeception for Wordpress (Wp-Browser 1.21)
 
 ## Installation
 
@@ -44,14 +44,16 @@ This WordPress project is intended to provide:
   git clone git@github.com:chapmanu/chap-press.git
   cd chap-press/public
   cp -v wp-config.php{-dist,}
-  ```
+
   # The wp-config file already contains the database information to get started.
   # These are for local development only.
+  ```
+
   
 
 - Install Automated Test Suite
 
-  Navigate to project folder root (/chap-press) and use composer:
+  Navigate to project folder root: `/chap-press` and use composer:
 
   ```
   composer install
