@@ -54,7 +54,7 @@ cp -v wp-config.php{-dist,}
 
 - **Install Automated Test Suite**
 
-Navigate to project folder root: `/chap-press` and use composer:
+Navigate to project folder root: `/chap-press`
 
 ```
 composer install
