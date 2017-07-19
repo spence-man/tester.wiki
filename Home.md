@@ -101,17 +101,17 @@ It will also hide the errors so they do not interrupt page generation.
 
 ***
 
-## Automated Testing ###
+## Automated Testing 
 
 ### Run Automated Tests
 
-1. **Run Local Server** at `\public`: `php -S localhost:8000`
+1. **Run Local Server** at `/public` dir: `php -S localhost:8000`
 
 2. **Navigate to root folder**: `/chap-press`
 
-3. **Execute**: `codecept run`
+3. **Execute** in terminal: `codecept run`
 
-See Table below for more specific commands
+**See Table** below for more specific commands
 
 ![Demo](http://codeception.com/images/codecept_run.gif)
 
