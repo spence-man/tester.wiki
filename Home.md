@@ -136,13 +136,13 @@ It will also hide the errors so they do not interrupt page generation.
 
 <br/>
 
-See [Chappress Wiki - Create A Test](https://github.com/chapmanu/chap-press/wiki#create-a-test) - See a quick example of how to create a test.
+[Chappress Wiki - Create A Test](https://github.com/chapmanu/chap-press/wiki#create-a-test) - See a quick example of how to create a test.
 
-See [Acceptance Doc](http://codeception.com/docs/03-AcceptanceTests) for more specifics
+[Acceptance Doc](http://codeception.com/docs/03-AcceptanceTests) for more specifics
 
-See [Codeception Console Commands](http://codeception.com/docs/reference/Commands)
+[Codeception Console Commands](http://codeception.com/docs/reference/Commands)
 
-See [Chappress Wiki - Automated Testing](https://github.com/chapmanu/chap-press/wiki#automated-testing)
+[Chappress Wiki - Automated Testing](https://github.com/chapmanu/chap-press/wiki#automated-testing)
 
 ***
 
