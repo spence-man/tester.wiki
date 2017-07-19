@@ -105,11 +105,11 @@ It will also hide the errors so they do not interrupt page generation.
 
 ### Run Automated Tests
 
-1. **Run Local Server** at `/public` dir: `php -S localhost:8000`
+1. **Run Local Server** at `/public` directory: `php -S localhost:8000`
 
 2. **Navigate to root folder**: `/chap-press`
 
-3. **Execute** in terminal: `codecept run`
+3. **Execute in terminal**: `codecept run`
 
 **See Table** below for more specific commands
 
@@ -136,12 +136,15 @@ It will also hide the errors so they do not interrupt page generation.
 
 <br/>
 
-[Chappress Wiki - Create A Test](https://github.com/chapmanu/chap-press/wiki#create-a-test) - See a quick example of how to create a test.
+**Test Resources**
 
-[Acceptance Doc](http://codeception.com/docs/03-AcceptanceTests) for more specifics
+[Chappress Wiki - Create A Test](https://github.com/chapmanu/chap-press/wiki#create-a-test) - See a quick example of how to create a test.
+[Wordpress Methods](https://github.com/lucatume/wp-browser#methods) - WordPress Methods to use when creating tests ($I->doSomething syntax).
+[General Test Methods](http://codeception.com/docs/modules/PhpBrowser) - General Methods to use from Codeception.
+
+**General**
 
 [Codeception Console Commands](http://codeception.com/docs/reference/Commands)
-
 [Chappress Wiki - Automated Testing](https://github.com/chapmanu/chap-press/wiki#automated-testing)
 
 ***
