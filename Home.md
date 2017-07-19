@@ -105,11 +105,11 @@ It will also hide the errors so they do not interrupt page generation.
 
 ### Run Automated Tests
 
-1. Run Local Server `php -S localhost:8000`
+1. **Run Local Server** at `\public`: `php -S localhost:8000`
 
-2. Navigate to root folder `/chap-press`
+2. **Navigate to root folder**: `/chap-press`
 
-3. Execute `codecept run`
+3. **Execute**: `codecept run`
 
 See Table below for more specific commands
 
@@ -135,19 +135,6 @@ See Table below for more specific commands
 | `codecept run --h` | General help |
 
 <br/>
-
-**Common Methods**
-
-```
-`$I->amOnPage('/wp-login.php');`
-`$I->see('Dashboard');`
-`$I->click('Posts');`
-`$I->loginAsAdmin();`
-`$I->amGoingTo('submit a post');`
-`$I->expect('submitted post was added to a list');`
-`$I->seeElement('nav');`
-`$I->seeInCurrentUrl('/wp-admin');`
-```
 
 See [Chappress Wiki - Create A Test](https://github.com/chapmanu/chap-press/wiki#create-a-test) - See a quick example of how to create a test.
 
