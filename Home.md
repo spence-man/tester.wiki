@@ -174,3 +174,17 @@ If you see this error when trying to create or grant privileges to a MYSQL user:
 Run `FLUSH PRIVILEGES;` first then run the command.
 
 [Skip-grant Source](https://unix.stackexchange.com/a/102916)
+
+Ansible will run a staging server to do WordPress testing.
+
+`# install pip, if needed`  
+`sudo easy_install pip`
+
+`sudo pip install ansible`  
+`ansible --version`
+
+`ssh-copy-id wimops@chappress-staging.chapman.edu`  
+`# copy SSH Public Key to Staging Server`
+
+`ansible all -m ping`  
+`# verify success`
