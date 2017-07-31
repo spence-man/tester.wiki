@@ -7,7 +7,8 @@ ChapPress is a simple WordPress project initiated by the Web and Interactive Mar
 3. [Installation](#installation)
 4. [Debugging](#debugging)
 5. [Automated Testing](#automated-testing)
-6. [Troubleshooting](#troubleshooting)
+6. [Ansible](#ansible)
+7. [Troubleshooting](#troubleshooting)
 
 ## Goals
 This WordPress project is intended to provide:
@@ -23,6 +24,7 @@ This WordPress project is intended to provide:
   - Composer (1.4.2)
 - PHP 7
 - Codeception for Wordpress (Wp-Browser 1.21)
+- Ansible (2.3.1)
 
 ***
 
@@ -30,18 +32,21 @@ This WordPress project is intended to provide:
 
 Installation process for the setting up Wordpress on a local environment.
 
-- **Create the MySQL user and database using the MariaDB monitor**.
+- **Create the MySQL user and databases using the MariaDB monitor**.
 
 ```
 mysql -uroot
 CREATE DATABASE chappress_dev;
 GRANT ALL PRIVILEGES ON chappress_dev.* TO "chappress"@"localhost" IDENTIFIED BY "chappress";
+
+CREATE DATABASE chappress_test;
+GRANT ALL PRIVILEGES ON chappress_test.* TO "chappress"@"localhost" IDENTIFIED BY "chappress";
+
 FLUSH PRIVILEGES;
 EXIT
 ```
 
-- **Download Chap-Press Git with WordPress** 
-
+- **Download Chap-Press Git with WordPress**
 
 ```
 git clone git@github.com:chapmanu/chap-press.git
@@ -54,29 +59,44 @@ cp -v wp-config.php{-dist,}
 
 - **Install Automated Test Suite**
 
-Navigate to project folder root: `/chap-press`
+**Navigate** to project folder root: `/chap-press`
 
 ```
 composer install
-#installs depedency from composer.json 
+composer update
+#installs dependency from composer.json
 
-echo "alias codecept=./vendor/bin/codecept" >> ~/.bash_profile  
+echo "alias codecept=./vendor/bin/codecept" >> ~/.bash_profile
 #creates an alias
+source ~/.bash_profile
 
-codecept --version  
+codecept --version
 ```
 
-Codeception executed as `codecept` or `./vendor/bin/codecept`
+Codeception **executed as** `codecept` or `./vendor/bin/codecept`
+
+- **Install Ansible**
+
+Ansible will run a staging server to do WordPress testing.
+
+`# install pip, if needed`  
+`sudo easy_install pip`
+
+`sudo pip install ansible`  
+`ansible --version`
+
+`ssh-copy-id wimops@chappress-staging.chapman.edu`  
+`# copy SSH Public Key to Staging Server`
+
+`ansible all -m ping`  
+`# verify success`
 
 - **Run the Server**
-  
-Navigate to the `/public` directory and run `php -S localhost:8000`
 
-
-Go to your browser and enter the url port: `http://localhost:8000`
-
-Server should be running in the terminal displaying PHP version, port location, and document root.
-Finish the final instructions through the WordPress installation. The WordPress admin panel should be displayed and the user should have full access to developing in a local environment.
+**Execute**: `php -S localhost:8222 -t ./public`  
+**Server** should be running in the terminal.  
+**Go to** the url: `http://localhost:8222`.  
+**Finish** the final instructions through the WordPress admin installation.  
 
 ***
 
@@ -101,53 +121,51 @@ It will also hide the errors so they do not interrupt page generation.
 
 ***
 
-## Automated Testing 
+## Automated Testing
 
 ### Run Automated Tests
 
-1. **Run Local Server** at `/public` directory: `php -S localhost:8000`
+- **Execute in terminal**: `codecept run`
 
-2. **Navigate to root folder**: `/chap-press`
+This command will run all tests (acceptance, functional, unit, wpunit)
 
-3. **Execute in terminal**: `codecept run`
-
-**See Table** below for more specific commands
-
-![Demo](http://codeception.com/images/codecept_run.gif)
+[See Table](#codeception-commands) below for more specific commands
 
 <br/>
+
+### Codeception Commands
 
 | Command | Description |
 | --- | --- |
 | `codecept run` | Run all tests |
-| `codecept run acceptance test.php`| Run a specific test from a suite|
-| `codecept run acceptance` | Run all the acceptance tests |
 | `codecept run unit` | Run all the unit tests |
 | `codecept run functional` | Run all the functional tests |
-| `codecept run wpunit` | Run all the wpunit tests |
-| `codecept run dry-run acceptance` | Do a dry run of a specific test |
+| `codecept run dry-run functional` | Do a dry run of a specific suite |
 | `codecept run --steps` | Print a step-by-step execution |
 | `codecept run --debug` | Print steps and debug information |
 | `codecept run --html` | Prints a stylized html report |
 | `codecept g:cept suite "Custom Name"` | Generates Cept (scenario-driven test) file |
 | `codecept g:cest suite "Custom Name"` | Generates Cest (scenario-driven object-oriented test) file |
-| `codecept g:test suite Custom Name` | Generates Unit test |
-| `codecept g:wpunit suite Custom Name` | Generates WPUnit test |
+| `codecept g:test suite "Custom Name"` | Generates Unit test |
 | `codecept run --h` | General help |
 
-[Codeception Console Commands](http://codeception.com/docs/reference/Commands)  
+[Codeception Console Commands](http://codeception.com/docs/reference/Commands)
 
 <br/>
 
 **Test Resources**
 
-[Chappress Wiki - Create A Test](https://github.com/chapmanu/chap-press/wiki#create-a-test) - See a quick example of how to create a test.    
+[Chappress Wiki - Create A Test](https://github.com/chapmanu/chap-press/wiki#create-a-test) - See a quick example of how to create a test.  
 [Wordpress Methods](https://github.com/lucatume/wp-browser#methods) - WordPress methods to use when creating tests ($I->doSomething syntax).  
 [General Test Methods](http://codeception.com/docs/modules/PhpBrowser) - General methods to use from Codeception.  
 
-**General** 
+**General**
 
-[Chappress Wiki - Automated Testing](https://github.com/chapmanu/chap-press/wiki#automated-testing)  
+[Chappress Wiki - Automated Testing](https://github.com/chapmanu/chap-press/wiki#automated-testing)
+
+***
+
+## Ansible
 
 ***
 
@@ -174,17 +192,3 @@ If you see this error when trying to create or grant privileges to a MYSQL user:
 Run `FLUSH PRIVILEGES;` first then run the command.
 
 [Skip-grant Source](https://unix.stackexchange.com/a/102916)
-
-Ansible will run a staging server to do WordPress testing.
-
-`# install pip, if needed`  
-`sudo easy_install pip`
-
-`sudo pip install ansible`  
-`ansible --version`
-
-`ssh-copy-id wimops@chappress-staging.chapman.edu`  
-`# copy SSH Public Key to Staging Server`
-
-`ansible all -m ping`  
-`# verify success`
