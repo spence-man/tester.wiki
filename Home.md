@@ -167,6 +167,10 @@ This command will run all tests (acceptance, functional, unit, wpunit)
 
 ## Ansible
 
+Run the ansible playbook:  
+`cd devops/ansible`  
+`ansible-playbook staging_server.yml`
+
 ***
 
 ## Troubleshooting
