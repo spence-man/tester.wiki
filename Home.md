@@ -175,6 +175,28 @@ Run the playbook from the ansible directory:
     cd devops/ansible
     ansible-playbook provision.yml --ask-become-pass
 
+***
+
+***
+
+## Capistrano
+
+Capistrano will deploy WordPress and this repo to the staging server.
+
+**Run Capistrano** from root folder `/chap-press`:
+
+```
+cap staging deploy
+```
+_*Note: Will ask for sudo to restart NGINX/PHP_
+
+**Staging Server**  
+- Database   : `chappress_dev`    
+- User       : `chappress`  
+- Password   : `password`  
+- Server root: `/usr/share/nginx/html/current/public`
+
+[Wiki](https://github.com/chapmanu/chap-press/wiki/Capistrano)
 
 ***
 
