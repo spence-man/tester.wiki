@@ -1,13 +1,3 @@
-- Wonolog (1.0.0)
-
-***
-
-
-
-
-
-
-
 ## Debugging
 
 ### Wonolog
