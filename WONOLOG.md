@@ -19,6 +19,14 @@ Run `composer update` if package is not installed.
 
 ### Intro
 
+Wonolog comes with an easy bootstrap routine and some out-of-the-box configurations that make it possible to have a working and effective logging system with zero effort. A
+
+
+1. Run `composer update` if package is not installed.
+1. ensure Composer autoload is loaded in wp-config.php or anytime before the 'muplugins_loaded' action is fired;
+1. MU plugin that, at least, contains this code:
+
+
 What is actually logged depends on the value of WP_DEBUG_LOG constant.
 When WP_DEBUG_LOG is set to true, Wonolog will log everything.
 
@@ -28,7 +36,7 @@ When WP_DEBUG_LOG is set to true, Wonolog will log everything.
 - uncaught exceptions;
 - WordPress errors and events (e.g., DB errors, HTTP API errors, wp_mail() errors, and 404 errors).
 
-Log path: public/wp-content/wonolog
+**Log path:** public/wp-content/wonolog
 
 ### Logging
 
@@ -37,14 +45,17 @@ The main hook to use for the scope is 'wonolog.log'. A bare-minimum example of l
     do_action( 'wonolog.log', 'Logged from wp-config.php' );
 
 A log can be customized with more information.The most important ones being the channel and the level of the log event.
-[See the Docs:](https://github.com/inpsyde/Wonolog/blob/master/docs/02-basic-wonolog-concepts.md)
 
-```do_action( 'wonolog.log', [
+```
+do_action( 'wonolog.log', [
     'message' => 'Something happened.',
     'channel' => 'DEBUG',
     'level'   => 100,
     'context' => [],
-] );```
+] );
+```
+
+[See the Docs:](https://github.com/inpsyde/Wonolog/tree/master/docs)
 
 ### WordPress Default Debug
 
