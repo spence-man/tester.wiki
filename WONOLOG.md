@@ -12,31 +12,17 @@
 
 ### Wonolog
 
-[Wonolog](https://github.com/inpsyde/Wonolog) is a [Monolog](https://github.com/Seldaek/monolog)-based logging package for WordPress. This package allows anything to be logged in a WordPress site. 
+[Wonolog](https://github.com/inpsyde/Wonolog) is a logging package for WordPress (based off of [Monolog](https://github.com/Seldaek/monolog)). This package allows anything to be logged in a WordPress site. 
+It is included in the `composer.json` file. Wonolog comes with an easy bootstrap routine and some out-of-the-box configurations that make it possible to have a working and effective logging system with zero effort.
 
-It is included in the `composer.json` file.  
-Run `composer update` if package is not installed.
+The standard log path: `public/wp-content/wonolog`  
+All custom Wonolog configurations have to be done in a MU plugin: `/public/wp-content/mu-plugins/wonolog_load.php`
 
-### Intro
-
-Wonolog comes with an easy bootstrap routine and some out-of-the-box configurations that make it possible to have a working and effective logging system with zero effort. A
-
-
-1. Run `composer update` if package is not installed.
-1. ensure Composer autoload is loaded in wp-config.php or anytime before the 'muplugins_loaded' action is fired;
-1. MU plugin that, at least, contains this code:
-
-
-What is actually logged depends on the value of WP_DEBUG_LOG constant.
-When WP_DEBUG_LOG is set to true, Wonolog will log everything.
-
-"Automatically" logged events include:
+Automatically logged events include:
 
 - PHP core notices, warnings and (fatal) errors;
 - uncaught exceptions;
 - WordPress errors and events (e.g., DB errors, HTTP API errors, wp_mail() errors, and 404 errors).
-
-**Log path:** public/wp-content/wonolog
 
 ### Logging
 
@@ -60,11 +46,7 @@ do_action( 'wonolog.log', [
 ### WordPress Default Debug
 
 WordPress comes with specific debug systems designed to simplify the process.
-The following are meant only for local testing and staging installs.
-
-The following code is already set in the `wp-config.php` file.
-It will log all errors, notices, and warnings to a file called `debug.log` in the wp-content directory.
-It will also hide the errors so they do not interrupt page generation.
+The following are meant only for local testing and staging installs. It will log all errors, notices, and warnings to a file called `debug.log` in the wp-content directory.
 
 <br/>
 
