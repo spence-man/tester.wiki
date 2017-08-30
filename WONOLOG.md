@@ -3,7 +3,21 @@
 ***
 
 
-Log path: public/wp-content/wonolog
+
+
+
+
+
+## Debugging
+
+### Wonolog
+
+[Wonolog](https://github.com/inpsyde/Wonolog) is a [Monolog](https://github.com/Seldaek/monolog)-based logging package for WordPress. This package allows anything to be logged in a WordPress site. 
+
+It is included in the `composer.json` file.  
+Run `composer update` if package is not installed.
+
+### Intro
 
 What is actually logged depends on the value of WP_DEBUG_LOG constant.
 When WP_DEBUG_LOG is set to true, Wonolog will log everything.
@@ -14,8 +28,25 @@ When WP_DEBUG_LOG is set to true, Wonolog will log everything.
 - uncaught exceptions;
 - WordPress errors and events (e.g., DB errors, HTTP API errors, wp_mail() errors, and 404 errors).
 
+Log path: public/wp-content/wonolog
 
-## Debugging
+### Logging
+
+The main hook to use for the scope is 'wonolog.log'. A bare-minimum example of logging with Wonolog could look like so:
+
+    do_action( 'wonolog.log', 'Logged from wp-config.php' );
+
+A log can be customized with more information.The most important ones being the channel and the level of the log event.
+[See the Docs:](https://github.com/inpsyde/Wonolog/blob/master/docs/02-basic-wonolog-concepts.md)
+
+```do_action( 'wonolog.log', [
+    'message' => 'Something happened.',
+    'channel' => 'DEBUG',
+    'level'   => 100,
+    'context' => [],
+] );```
+
+### WordPress Default Debug
 
 WordPress comes with specific debug systems designed to simplify the process.
 The following are meant only for local testing and staging installs.
