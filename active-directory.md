@@ -7,14 +7,12 @@ Chapman users can log in with their **Chapman Network ID** on the staging server
 The plugin is located at: `/content/plugins/next-active-directory-integration`
 
 The `wp-content` directory is symlinked to the `/content` at the root of project.
-
     /public/
       /wp-content --> ../content
 
  
 **Requirements**
-
-Next ADI Version: 2.0.14
-PHP >= 5.6
-LDAP support
-OpenSSL Support for TLS (recommended)
+- Next ADI Version: 2.0.14
+- PHP >= 5.6
+- LDAP support
+- OpenSSL Support for TLS (recommended)
